@@ -10,7 +10,7 @@ Fullscreen generative WebGL 2 visuals in the browser, driven by a tempo the user
 - Env-gated benches are skipped unless their variable is set (`describe.skipIf`). They write tables, not assertions:
   - `BPM_BENCH=<out.md>` or `BPM_CLOCK=<out.md>` or `BPM_WAVS=<dir>` with `npx vitest run src/tempoBench.test.ts` (detector table about 35 s; beat clock table; WAVs for a fake microphone).
   - `BPM_REAL=<dir>` (an `index.json` listing 16-bit WAVs; optional `BPM_REAL_INDEX`, `BPM_REAL_OUT`) with `src/tempoReal.test.ts`. Recordings of music are copyrighted: never commit audio.
-- Every push to `main` runs `.github/workflows/pages.yml`: `npm ci`, `npm run build`, `npm test`, then publishes `dist/` to GitHub Pages. A red build or test publishes nothing, so `main` always builds and passes. The site is at a domain root: Vite `base` stays `/` and the manifest and icons are linked by absolute path.
+- The site is https://plasma8.nilcaream.com, built from `main` with `npm run build`; a push publishes nothing by itself. `main` always builds and passes `npm test`. The site is at a domain root: Vite `base` stays `/` and the manifest and icons are linked by absolute path.
 
 ## Layout
 
